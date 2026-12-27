@@ -1,0 +1,10 @@
+{
+  "$schema": "https://developers.cloudflare.com/wrangler/configuration/",
+  "name": "drinking101",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-02-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS"
+  }
+}
